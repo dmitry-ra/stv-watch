@@ -32,6 +32,7 @@ def stv(*args, timeout=60):
 
 def test_the_crc_is_the_build_of_that_game():
     assert builds.crc_for(TF2_BUILD, "tf2") == 0x5FCD4733
+    assert builds.crc_for("11345306", "hl2dm") == 0xD9B6082D
     assert builds.crc_for("10889068", "hl2dm") == 0xD9B6082D
     with pytest.raises(builds.UnknownBuild, match="of hl2dm: add its CRC to stvwatch/games/hl2dm"):
         builds.crc_for(TF2_BUILD, "hl2dm")

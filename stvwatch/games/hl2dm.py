@@ -52,6 +52,7 @@ GAME = Game(
     module="stvwatch/games/hl2dm.py",
     # g_SendTableCRC of engine_srv.so of the build (tools/read_crc.py)
     crc_by_build={
+        "11345306": 0xD9B6082D,
         "10889068": 0xD9B6082D,
         "9540945": 0x35B19FD9,
     },
